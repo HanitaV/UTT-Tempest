@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import rawDataset from './data/questions.generated.json';
 import type { AppTab, PracticeFilter, QuizDataset } from './types/quiz';
 import { useQuizStore } from './hooks/useQuizStore';
@@ -53,6 +54,7 @@ export function App() {
 
   return (
     <div className="min-h-screen flex flex-col pb-20 md:pb-0">
+      <Analytics />
       <TopSupportRibbon hasVoted={state.hasClickedVote} onVoteClick={markVoted} />
 
       <Header
