@@ -202,7 +202,7 @@ export function ExamView({
               <button
                 type="button"
                 onClick={() => startExam(preset)}
-                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer"
               >
                 <Play className="w-4 h-4 fill-current" />
                 Bắt đầu làm bài
@@ -306,7 +306,7 @@ export function ExamView({
                     <span
                       className={`shrink-0 w-7 h-7 rounded-lg flex items-center justify-center font-mono-num text-xs font-bold mt-0.5 ${
                         selected
-                          ? 'bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a]'
+                          ? 'bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)]'
                           : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)]'
                       }`}
                     >
@@ -331,7 +331,7 @@ export function ExamView({
                 type="button"
                 disabled={currentIdx >= examQuestions.length - 1}
                 onClick={() => setCurrentIdx((i) => i + 1)}
-                className="px-5 py-2 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] disabled:opacity-40 cursor-pointer"
+                className="px-5 py-2 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] disabled:opacity-40 cursor-pointer"
               >
                 Câu tiếp →
               </button>
@@ -353,7 +353,7 @@ export function ExamView({
                     onClick={() => setCurrentIdx(idx)}
                     className={`relative h-9 rounded-lg border font-mono-num text-xs font-semibold cursor-pointer ${
                       isDone
-                        ? 'bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] border-transparent'
+                        ? 'bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] border-transparent'
                         : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)] border-[var(--border-hairline)]'
                     } ${isCurr ? 'ring-2 ring-amber-400' : ''}`}
                   >

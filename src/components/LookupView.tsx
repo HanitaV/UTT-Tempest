@@ -103,7 +103,7 @@ export function LookupView({
               onClick={() => setScope('all')}
               className={`px-3 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer ${
                 scope === 'all'
-                  ? 'bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] border-transparent'
+                  ? 'bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] border-transparent'
                   : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)] border-[var(--border-hairline)]'
               }`}
             >
@@ -154,7 +154,7 @@ export function LookupView({
               <button
                 type="button"
                 onClick={() => onPracticeFiltered(scope)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] cursor-pointer"
               >
                 <Play className="w-3.5 h-3.5 fill-current" />
                 Luyện nhóm này

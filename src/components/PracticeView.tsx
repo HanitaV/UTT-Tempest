@@ -245,7 +245,7 @@ export function PracticeView({
               setFilter('all');
               setCurrentIndex(0);
             }}
-            className="mt-2 px-4 py-2 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] cursor-pointer"
+            className="mt-2 px-4 py-2 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] cursor-pointer"
           >
             Xem tất cả câu hỏi
           </button>
@@ -383,7 +383,7 @@ export function PracticeView({
                   type="button"
                   onClick={handleNext}
                   disabled={safeIndex >= filteredQuestions.length - 1}
-                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
                 >
                   Câu tiếp
                   <ChevronRight className="w-4 h-4" />

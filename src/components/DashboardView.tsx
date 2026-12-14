@@ -89,7 +89,7 @@ export function DashboardView({
               <button
                 type="button"
                 onClick={() => onStartPractice('all', 'unanswered', false)}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer"
               >
                 {answeredIds.length > 0 ? 'Tiếp tục ôn câu chưa làm' : 'Bắt đầu luyện tập ngay'}
                 <ArrowRight className="w-4 h-4" />
@@ -271,7 +271,7 @@ export function DashboardView({
                     <button
                       type="button"
                       onClick={() => onStartPractice(chapter.id, 'all', false)}
-                      className="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold bg-[var(--accent-indigo)] text-[var(--bg-surface)] dark:text-[#14123a] hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer"
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold bg-[var(--accent-indigo)] text-[var(--accent-indigo-fg)] hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer"
                     >
                       Luyện tập
                       <ArrowRight className="w-3.5 h-3.5" />
