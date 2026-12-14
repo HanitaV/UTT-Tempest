@@ -1,0 +1,32 @@
+{
+  "name": "utt-tempest",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate:data": "node scripts/generate-quiz-data.mjs",
+    "generate:pdf": "node scripts/generate-pdf.mjs",
+    "predev": "node scripts/generate-quiz-data.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/generate-quiz-data.mjs",
+    "build": "tsc -b && vite build",
+    "postbuild": "node scripts/copy-pdf-to-dist.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "qrcode": "^1.5.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}
